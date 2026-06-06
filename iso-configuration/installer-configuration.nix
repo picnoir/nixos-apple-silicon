@@ -24,6 +24,8 @@
   # Adds terminus_font for people with HiDPI displays
   console.packages = [ pkgs.terminus_font ];
 
+  users.users.root.openssh.authorizedKeys.keys = [ "sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIEPPocCK4JCbFWshVHMgICOm61LC6V2JAXThzKjXv7TSAAAABHNzaDo= ninjatrappeur@framework" ];
+
   # ISO naming.
   image.fileName = "${config.image.baseName}-${config.system.nixos.label}-${pkgs.stdenv.hostPlatform.system}.iso";
 
